@@ -1,0 +1,23 @@
+{
+    "Keep current cursor": {
+        "Keep current cursor": "Не менять курсор"
+    },
+    "System Default": {
+        "System Default": "Системная тема"
+    },
+    "Light mode cursor": {
+        "Light mode cursor": "Курсор в светлом режиме"
+    },
+    "Applied when Dux switches to light mode.": {
+        "Applied when Dux switches to light mode.": "Применяется при переходе Dux в светлый режим."
+    },
+    "Dark mode cursor": {
+        "Dark mode cursor": "Курсор в тёмном режиме"
+    },
+    "Applied when Dux switches to dark mode.": {
+        "Applied when Dux switches to dark mode.": "Применяется при переходе Dux в тёмный режим."
+    },
+    "Cursor theme is not installed: %1": {
+        "Cursor theme is not installed: %1": "Тема курсора не установлена: %1"
+    }
+}
