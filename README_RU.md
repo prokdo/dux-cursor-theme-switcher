@@ -8,7 +8,7 @@
 
 ## Установка
 
-Требуется Dux Shell 2.1 или новее. Для ручной установки поместите этот репозиторий в `${XDG_CONFIG_HOME:-$HOME/.config}/dms/plugins/cursorThemeSwitcher` и перезапустите Dux.
+Требуется Dux Shell 2.0 или новее. Для ручной установки поместите этот репозиторий в `${XDG_CONFIG_HOME:-$HOME/.config}/dms/plugins/cursorThemeSwitcher` и перезапустите Dux.
 
 ## Использование
 

@@ -8,7 +8,7 @@ Use separate cursor themes for light and dark mode in Dux Modular Shell.
 
 ## Installation
 
-Requires Dux Shell 2.1 or later. To install manually, place this repository in `${XDG_CONFIG_HOME:-$HOME/.config}/dms/plugins/cursorThemeSwitcher` and restart Dux.
+Requires Dux Shell 2.0 or later. To install manually, place this repository in `${XDG_CONFIG_HOME:-$HOME/.config}/dms/plugins/cursorThemeSwitcher` and restart Dux.
 
 ## Usage
 
